@@ -1,0 +1,47 @@
+{
+  "name": "io_bound",
+  "processes": [
+    {
+      "pid": 1,
+      "arrival_time": 0,
+      "priority": 2,
+      "bursts": [
+        { "kind": "cpu", "duration": 2 },
+        { "kind": "io", "duration": 8 },
+        { "kind": "cpu", "duration": 2 },
+        { "kind": "io", "duration": 6 },
+        { "kind": "cpu", "duration": 2 }
+      ]
+    },
+    {
+      "pid": 2,
+      "arrival_time": 1,
+      "priority": 3,
+      "bursts": [
+        { "kind": "cpu", "duration": 1 },
+        { "kind": "io", "duration": 5 },
+        { "kind": "cpu", "duration": 2 }
+      ]
+    },
+    {
+      "pid": 3,
+      "arrival_time": 2,
+      "priority": 1,
+      "bursts": [
+        { "kind": "cpu", "duration": 3 },
+        { "kind": "io", "duration": 7 },
+        { "kind": "cpu", "duration": 1 }
+      ]
+    },
+    {
+      "pid": 4,
+      "arrival_time": 4,
+      "priority": 4,
+      "bursts": [
+        { "kind": "cpu", "duration": 2 },
+        { "kind": "io", "duration": 9 },
+        { "kind": "cpu", "duration": 2 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "mixed",
+  "processes": [
+    {
+      "pid": 1,
+      "arrival_time": 0,
+      "priority": 3,
+      "bursts": [
+        { "kind": "cpu", "duration": 8 },
+        { "kind": "io", "duration": 4 },
+        { "kind": "cpu", "duration": 5 }
+      ]
+    },
+    {
+      "pid": 2,
+      "arrival_time": 1,
+      "priority": 1,
+      "bursts": [
+        { "kind": "cpu", "duration": 3 },
+        { "kind": "io", "duration": 5 },
+        { "kind": "cpu", "duration": 3 }
+      ]
+    },
+    {
+      "pid": 3,
+      "arrival_time": 2,
+      "priority": 4,
+      "bursts": [
+        { "kind": "cpu", "duration": 12 }
+      ]
+    },
+    {
+      "pid": 4,
+      "arrival_time": 4,
+      "priority": 2,
+      "bursts": [
+        { "kind": "cpu", "duration": 4 },
+        { "kind": "io", "duration": 3 },
+        { "kind": "cpu", "duration": 6 }
+      ]
+    },
+    {
+      "pid": 5,
+      "arrival_time": 7,
+      "priority": 0,
+      "bursts": [
+        { "kind": "cpu", "duration": 2 },
+        { "kind": "io", "duration": 8 },
+        { "kind": "cpu", "duration": 2 }
+      ]
+    }
+  ]
+}
