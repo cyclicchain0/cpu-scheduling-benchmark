@@ -1,8 +1,8 @@
-# cpu-scheduling-benchmark
+# CPU Scheduling Benchmark
 
 A local Rust command-line tool for simulating and benchmarking CPU scheduling algorithms with configurable process workloads.
 
-The project uses a discrete-time simulator: time advances in integer ticks, processes move through CPU and I/O bursts, and schedulers decide which ready process should run next. It is intended as a small systems programming portfolio project, not as a production OS model.
+The project uses a discrete-time simulator: time advances in integer ticks, processes move through CPU and I/O bursts, and schedulers decide which ready process should run next. 
 
 ## Why CPU Scheduling Matters
 
