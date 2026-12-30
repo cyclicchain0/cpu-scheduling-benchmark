@@ -183,19 +183,3 @@ Run Clippy:
 ```bash
 cargo clippy --all-targets -- -D warnings
 ```
-
-## Limitations
-
-- The simulator is discrete-time and intentionally simplified.
-- It models CPU and I/O burst ordering, not device-level I/O contention.
-- Context-switch cost is a fixed tick delay.
-- MLFQ parameters are currently fixed in code: queue quantums `[2, 4, 8]` and boost interval `25`.
-- Metrics are deterministic for a fixed workload, seed, and CLI configuration.
-
-## Future Improvements
-
-- Add CLI flags for MLFQ queue count, quantums, and boost interval.
-- Add timeline export for Gantt chart rendering.
-- Add per-process metrics output.
-- Add workload validation for stricter CPU/I/O alternation.
-- Add property tests for scheduler invariants.
